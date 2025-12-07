@@ -1,0 +1,75 @@
+{
+  "name": "@capyseo/sveltekit",
+  "version": "0.1.0",
+  "description": "SvelteKit integration for Capyseo SEO analyzer - analyze pages during development and build",
+  "type": "module",
+  "license": "MIT",
+  "author": "Capyseo <hello@capyseo.dev>",
+  "homepage": "https://capyseo.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/capyseo/adapter-sveltekit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/capyseo/adapter-sveltekit/issues"
+  },
+  "keywords": [
+    "seo",
+    "sveltekit",
+    "svelte",
+    "vite",
+    "vite-plugin",
+    "analyzer",
+    "seo-analyzer",
+    "meta-tags",
+    "accessibility",
+    "web-vitals"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "svelte": "./dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "svelte": "./dist/index.js",
+      "import": "./dist/index.js"
+    },
+    "./vite": {
+      "types": "./dist/vite-plugin.d.ts",
+      "import": "./dist/vite-plugin.js"
+    },
+    "./hooks": {
+      "types": "./dist/hooks.d.ts",
+      "import": "./dist/hooks.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "lint": "biome check src",
+    "format": "biome format --write src",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@capyseo/core": "file:../capyseo-core"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.0",
+    "@types/node": "^22.0.0",
+    "svelte": "^5.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "@sveltejs/kit": "^2.0.0",
+    "svelte": "^4.0.0 || ^5.0.0",
+    "vite": "^5.0.0 || ^6.0.0"
+  }
+}
