@@ -2,7 +2,7 @@
 
 **SvelteKit integration** for Capyseo with Vite plugin and dev-time server hooks.
 
-![Capyseo SvelteKit](../assets/banners/capyseo-sveltekit-banner.png)
+![Capyseo SvelteKit](assets/capyseo-sveltekit-banner.png)
 
 [![npm version](https://img.shields.io/npm/v/@capyseo/sveltekit.svg)](https://www.npmjs.com/package/@capyseo/sveltekit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
