@@ -590,6 +590,15 @@ If `minScore` is set and pages don't meet it, the build will fail. Either:
 
 ---
 
+## Support
+
+- 📖 **[Documentation](https://capyseo.dev/docs/sveltekit)**
+- ✉️ **[Email](mailto:chill@capyseo.dev)**
+- 💬 **[Discussions](https://github.com/Capyseo/sveltekit/discussions)**
+- 🐛 **[Issues](https://github.com/Capyseo/sveltekit/issues)**
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for development setup and guidelines.
