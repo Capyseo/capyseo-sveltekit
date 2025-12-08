@@ -10,7 +10,8 @@
     "declarationMap": true,
     "sourceMap": true,
     "outDir": "./dist",
-    "rootDir": "./src"
+    "rootDir": "./src",
+    "types": ["bun-types", "@sveltejs/kit"]
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"]
