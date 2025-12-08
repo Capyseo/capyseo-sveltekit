@@ -8,7 +8,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![SvelteKit](https://img.shields.io/badge/SvelteKit-2.x-FF3E00?logo=svelte)](https://kit.svelte.dev)
 
-**[Documentation](https://capyseo.dev/docs/sveltekit)** · **[GitHub](https://github.com/Capyseo/sveltekit)** · **[Report Issue](https://github.com/Capyseo/sveltekit/issues)**
+**[Documentation](https://capyseo.dev/docs/sveltekit)** · **[GitHub](https://github.com/Capyseo/capyseo-sveltekit)** · **[Report Issue](https://github.com/Capyseo/capyseo-sveltekit/issues)**
 
 **Part of the [Capyseo](https://capyseo.dev) toolkit.**
 
@@ -585,8 +585,8 @@ If `minScore` is set and pages don't meet it, the build will fail. Either:
 
 | Package | Description |
 |---------|-------------|
-| [@capyseo/core](https://github.com/capyseo/core) | Core analysis engine (for custom integrations) |
-| [@capyseo/cli](https://github.com/capyseo/cli) | Command-line interface (for any site) |
+| [@capyseo/core](https://github.com/Capyseo/capyseo-core) | Core analysis engine (for custom integrations) |
+| [@capyseo/cli](https://github.com/Capyseo/capyseo-cli) | Command-line interface (for any site) |
 
 ---
 
@@ -594,8 +594,8 @@ If `minScore` is set and pages don't meet it, the build will fail. Either:
 
 - 📖 **[Documentation](https://capyseo.dev/docs/sveltekit)**
 - ✉️ **[Email](mailto:chill@capyseo.dev)**
-- 💬 **[Discussions](https://github.com/Capyseo/sveltekit/discussions)**
-- 🐛 **[Issues](https://github.com/Capyseo/sveltekit/issues)**
+- 💬 **[Discussions](https://github.com/Capyseo/capyseo-sveltekit/discussions)**
+- 🐛 **[Issues](https://github.com/Capyseo/capyseo-sveltekit/issues)**
 
 ---
 
