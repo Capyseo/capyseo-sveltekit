@@ -39,8 +39,7 @@ export function capyseo(options: CapyseoPluginOptions = {}): Plugin {
   let isDev = false;
   let server: ViteDevServer | null = null;
 
-  const shouldAnalyze = (path: string): boolean =>
-    shouldAnalyzePath(path, options.exclude);
+  const shouldAnalyze = (path: string): boolean => shouldAnalyzePath(path, options.exclude);
 
   return {
     name: 'capyseo-sveltekit',
@@ -48,8 +47,7 @@ export function capyseo(options: CapyseoPluginOptions = {}): Plugin {
     configResolved(config) {
       isDev = config.command === 'serve';
       analyzer = new SEOAnalyzer({
-        geminiApiKey:
-          options.geminiApiKey ?? process.env.GEMINI_API_KEY,
+        geminiApiKey: options.geminiApiKey ?? process.env.GEMINI_API_KEY,
         liveChecks: false, // Don't do live checks in build
       });
     },
@@ -82,10 +80,7 @@ export function capyseo(options: CapyseoPluginOptions = {}): Plugin {
               // Analyze async without blocking response
               setImmediate(async () => {
                 try {
-                  const report = await analyzer.analyzePage(
-                    body,
-                    req.url || '/'
-                  );
+                  const report = await analyzer.analyzePage(body, req.url || '/');
                   if (report.issues.length > 0) {
                     logReport(report);
                   }
@@ -121,23 +116,16 @@ export function capyseo(options: CapyseoPluginOptions = {}): Plugin {
 
           // In build mode, check thresholds
           if (!isDev) {
-            if (
-              options.minScore &&
-              report.score < options.minScore
-            ) {
+            if (options.minScore && report.score < options.minScore) {
               throw new Error(
-                `SEO score ${report.score} is below minimum ${options.minScore} for ${path}`
+                `SEO score ${report.score} is below minimum ${options.minScore} for ${path}`,
               );
             }
 
             if (options.failOnError) {
-              const errors = report.issues.filter(
-                (i) => i.severity === 'error'
-              );
+              const errors = report.issues.filter((i) => i.severity === 'error');
               if (errors.length > 0) {
-                throw new Error(
-                  `${errors.length} SEO errors found in ${path}`
-                );
+                throw new Error(`${errors.length} SEO errors found in ${path}`);
               }
             }
           }
