@@ -25,11 +25,16 @@ jobs:
           bun run build
           bun link
 
+      - name: Remove @capyseo/core from package.json temporarily
+        run: |
+          sed -i '/"@capyseo\/core":/d' package.json
+          cat package.json
+
+      - name: Install other dependencies
+        run: bun install
+
       - name: Link @capyseo/core
         run: bun link @capyseo/core
-
-      - name: Install dependencies
-        run: bun install
 
       - name: Lint
         run: bun run lint

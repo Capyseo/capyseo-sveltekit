@@ -1,7 +1,7 @@
-import type { Plugin, ViteDevServer } from 'vite';
 import { SEOAnalyzer } from '@capyseo/core';
-import { shouldAnalyzePath } from './utils/matcher';
+import type { Plugin, ViteDevServer } from 'vite';
 import { logReport } from './utils/logger';
+import { shouldAnalyzePath } from './utils/matcher';
 
 export interface CapyseoPluginOptions {
   /**
@@ -95,7 +95,7 @@ export function capyseo(options: CapyseoPluginOptions = {}): Plugin {
               });
             }
 
-            return (originalEnd as Function).apply(this, args);
+            return (originalEnd as (...args: unknown[]) => unknown).apply(this, args);
           };
           res.end = wrappedEnd as typeof res.end;
 

@@ -1,7 +1,7 @@
-import type { Handle } from '@sveltejs/kit';
 import { SEOAnalyzer, type SEOReport } from '@capyseo/core';
-import { shouldAnalyzePath } from './utils/matcher';
+import type { Handle } from '@sveltejs/kit';
 import { logReport } from './utils/logger';
+import { shouldAnalyzePath } from './utils/matcher';
 
 export interface CapyseoHandleOptions {
   /**
