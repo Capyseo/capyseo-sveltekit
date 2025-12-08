@@ -8,10 +8,10 @@
   "homepage": "https://capyseo.dev",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/capyseo/adapter-sveltekit.git"
+    "url": "git+https://github.com/Capyseo/capyseo-sveltekit.git"
   },
   "bugs": {
-    "url": "https://github.com/capyseo/adapter-sveltekit/issues"
+    "url": "https://github.com/Capyseo/capyseo-sveltekit/issues"
   },
   "keywords": [
     "seo",
