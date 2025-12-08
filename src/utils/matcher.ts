@@ -3,9 +3,7 @@ import picomatch from 'picomatch';
 /**
  * Creates a function that tests if a path should be excluded based on patterns
  */
-export function createExcludeMatcher(
-  patterns: string[] | undefined
-): (path: string) => boolean {
+export function createExcludeMatcher(patterns: string[] | undefined): (path: string) => boolean {
   if (!patterns || patterns.length === 0) {
     return () => false;
   }
@@ -20,10 +18,7 @@ export function createExcludeMatcher(
 /**
  * Tests if a path should be analyzed (not excluded)
  */
-export function shouldAnalyzePath(
-  path: string,
-  excludePatterns?: string[]
-): boolean {
+export function shouldAnalyzePath(path: string, excludePatterns?: string[]): boolean {
   if (!excludePatterns || excludePatterns.length === 0) {
     return true;
   }

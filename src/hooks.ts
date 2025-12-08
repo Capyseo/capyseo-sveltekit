@@ -32,20 +32,15 @@ export interface CapyseoHandleOptions {
   onReport?: (report: SEOReport) => void;
 }
 
-export function createCapyseoHandle(
-  options: CapyseoHandleOptions = {}
-): Handle {
+export function createCapyseoHandle(options: CapyseoHandleOptions = {}): Handle {
   const analyzer = new SEOAnalyzer({
-    geminiApiKey:
-      options.geminiApiKey ?? process.env.GEMINI_API_KEY,
+    geminiApiKey: options.geminiApiKey ?? process.env.GEMINI_API_KEY,
     liveChecks: false,
   });
 
-  const isEnabled =
-    options.enabled ?? process.env.NODE_ENV === 'development';
+  const isEnabled = options.enabled ?? process.env.NODE_ENV === 'development';
 
-  const shouldAnalyze = (path: string): boolean =>
-    shouldAnalyzePath(path, options.exclude);
+  const shouldAnalyze = (path: string): boolean => shouldAnalyzePath(path, options.exclude);
 
   return async ({ event, resolve }) => {
     const response = await resolve(event);
