@@ -4,7 +4,7 @@
   "description": "SvelteKit integration for Capyseo SEO analyzer - analyze pages during development and build",
   "type": "module",
   "license": "MIT",
-  "author": "Capyseo <hello@capyseo.dev>",
+  "author": "Capyseo <chill@capyseo.dev>",
   "homepage": "https://capyseo.dev",
   "repository": {
     "type": "git",
