@@ -62,7 +62,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.0",
-    "@types/node": "^22.0.0",
+    "@types/node": "^25.0.2",
     "svelte": "^5.0.0",
     "tsup": "^8.3.0",
     "typescript": "^5.7.0"
